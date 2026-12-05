@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>助老服务 · 文化暖巢</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="modules.css">
+<script src="modules.js" defer></script>
+</head>
+<body class="resource-page">
+<header class="resource-header">
+<a class="brand" href="index.html">文化暖巢</a>
+<div class="resource-header-actions"><a class="button resource-home" href="index.html"><span aria-hidden="true">←</span> 返回首页</a><button type="button" id="reading-size" aria-pressed="false">大字版</button></div>
+</header>
+<main class="resource-main">
+<h1>助老服务</h1>
+<nav class="resource-nav" aria-label="服务目录">
+<a href="#culture">银龄文化馆</a><a href="#classroom">数字助老课堂</a>
+<a href="#fraud">反诈中心</a><a href="#exhibit">实践展厅</a>
+<a href="#needs">陪伴需求自查</a><a href="#volunteer">志愿陪伴站</a>
+</nav>
+<section id="culture" class="resource-section">
+<h2>银龄文化馆</h2>
+<div class="resource-grid">
+<article><h3>听豫剧，聊戏文</h3><p>还记得第一次在哪儿听戏吗？可以从一段自己熟悉的唱腔聊起，也可以和家人讲讲当年赶集看戏的经历。</p><details><summary>和家人聊一聊</summary><p>你最喜欢哪个角色？以前是谁陪你去看戏？现在还会哼哪两句？</p></details></article>
+<article><h3>家里的老物件</h3><p>找一件有故事的物品，像旧搪瓷缸、针线盒或老相册，说说它什么时候来到家里、平时怎么用。</p><details><summary>试试记录一件老物件</summary><p>先拍一张照片，再用手机录下物件的来历。分享前先问问讲述者愿意给谁看。</p></details></article>
+<article><h3>讲个家乡故事</h3><p>从村口的一棵树、一条集市老街或一道年节饭菜说起，把记得的细节讲给家里年轻人听。</p><details><summary>看看怎么开头</summary><p>那是什么地方？你小时候常和谁去？今天再去，最明显的变化是什么？</p></details></article>
+</div>
+<div class="culture-media">
+<h3>戏曲视频与寓言</h3>
+<div class="resource-grid">
+<article><h4>豫剧《花木兰》</h4><p>周宇演唱选段《谁说女子不如男》。</p><a class="button" href="https://tv.cctv.com/2019/09/24/VIDEu8o4yqZ9MzFi1eQHabn7190924.shtml" target="_blank" rel="noopener">去央视网看视频</a></article>
+<article><h4>央视豫剧影像馆</h4><p>浏览《穆桂英挂帅》等豫剧唱段，选一段喜欢的戏。</p><a class="button" href="https://tv.cctv.com/special/xiqu/yuju/index.shtml" target="_blank" rel="noopener">去央视网选戏</a></article>
+<article><h4>寓言小故事 · 守株待兔</h4><details><summary>展开故事</summary><p>一只兔子撞到树桩，种田人碰巧捡到了它。第二天，他放下农具，又坐在树桩旁等兔子。等了许多天，兔子没有来，田里的草却越长越高。</p><p>聊一聊：你遇到过哪些只能碰巧发生一次的事？</p></details></article>
+</div>
+</div>
+</section>
+<section id="classroom" class="resource-section">
+<h2>数字助老课堂</h2>
+<details><summary>给家人打微信视频电话</summary><button class="lesson-audio" type="button">▶ 播放本课语音</button><ol><li>打开微信，找到家人的聊天窗口。</li><li>点输入框旁的加号，找到通话入口。</li><li>选择视频通话，等待家人接听。结束时点红色挂断按钮。</li></ol></details>
+<details><summary>把手机上的字调大</summary><button class="lesson-audio" type="button">▶ 播放本课语音</button><ol><li>打开手机设置，在搜索栏输入「字体大小」。</li><li>打开匹配的设置，拖动滑块并查看预览。</li><li>返回常用应用试读。个别应用也可以单独设置字体。</li></ol></details>
+<details><summary>学会暂停和收藏短视频</summary><button class="lesson-audio" type="button">▶ 播放本课语音</button><ol><li>打开一条自己喜欢的视频，轻点画面试着暂停或继续。</li><li>查找「收藏」入口，有些应用会把它放在分享菜单里。</li><li>到个人页面找收藏记录，试着重新打开刚才的视频。</li></ol></details>
+<p>按钮名称和位置可能随手机型号、应用版本变化。</p>
+<p id="lesson-audio-status" role="status"></p>
+</section>
+<section id="fraud" class="resource-section">
+<h2>反诈中心</h2>
+<p>情景练习。选一个做法，看看解析。</p>
+<button type="button" id="refresh-quiz">换一组题</button>
+<p id="quiz-progress" role="status"></p>
+<div class="resource-grid" id="quiz-cards"></div>
+</section>
+<section id="exhibit" class="resource-section">
+<h2>实践展厅</h2>
+<div class="resource-grid">
+<article><h3>实地调研纪实</h3><img src="assets/photos/photo-36.jpg" alt="志愿团队在宝莲寺镇区域养老服务中心前合影" loading="lazy"><p>查看走访照片、团队行动和实践记录。</p><a class="button" href="index.html#practice">查看实践记录</a></article>
+<article><h3>从走访到问卷</h3><p>通过调研地图查看各地样本分布，也可以打开研究大屏查看问卷汇总。</p><a class="button" href="index.html#research">查看调研地图</a> <a class="button" href="dashboard.html">查看研究大屏</a></article>
+</div>
+</section>
+<section id="needs" class="resource-section">
+<h2>陪伴需求自查</h2>
+<p>勾选你现在想获得的帮助。选项仅在当前网页中使用。</p>
+<form id="needs-form">
+<fieldset>
+<legend>你想从哪件事开始？</legend>
+<label><input type="checkbox" value="contact"> 想和家人多说说话</label>
+<label><input type="checkbox" value="phone"> 想学会用手机联系家人</label>
+<label><input type="checkbox" value="company"> 想找人一起参加活动</label>
+</fieldset>
+<button type="submit">查看建议</button>
+</form>
+<div id="needs-result" role="status"></div>
+<a id="copy-needs" href="#registration">带着已选需求去登记</a>
+</section>
+<section id="volunteer" class="resource-section">
+<h2>志愿陪伴站</h2>
+<p>下面是适合社区组织开展的服务示例。实际开展时间和地点以社区通知为准。</p>
+<div class="resource-grid">
+<article><h3>手机陪练</h3><p>从拨打视频电话、调大字体或查找收藏中选一个目标，由志愿者现场示范，再请老人自己操作一遍。</p><a href="#classroom">查看可用教程</a></article>
+<article><h3>文化陪伴</h3><p>围绕戏曲、家乡故事或老照片组织小组交流，活动开始前确认大家是否愿意拍照或录音。</p><a href="#culture">查看活动话题</a></article>
+<article><h3>参与志愿服务</h3><p>到所在社区服务站询问活动时间、集合地点和报名方式。到场后和组织者确认服务内容与陪伴时长。</p><a href="#exhibit">查看团队实践</a></article>
+</div>
+<div id="registration">
+<h3>陪伴服务需求登记</h3>
+<p id="registration-info">登记可在本机生成文件，由你交给社区或志愿团队。网站当前没有线上接收渠道。</p>
+<form id="registration-form" aria-describedby="registration-info">
+<div class="registration-fields">
+<label>怎么称呼你（必填）<input name="name" type="text" maxlength="40" required></label>
+<label>联系电话（选填）<input name="phone" type="tel" autocomplete="tel" maxlength="30"></label>
+<label>所在社区或村（选填）<input name="community" type="text" maxlength="80"></label>
+<label>方便联系的时间（选填）<input name="availability" type="text" maxlength="80" placeholder="例如：工作日下午"></label>
+</div>
+<fieldset id="registration-options">
+<legend>需要什么帮助？（可多选）</legend>
+<label><input name="service" type="checkbox" value="contact"> 多和家人联系</label>
+<label><input name="service" type="checkbox" value="phone"> 学手机或视频通话</label>
+<label><input name="service" type="checkbox" value="company"> 参加文化活动或聊天陪伴</label>
+<label><input name="service" type="checkbox" value="other"> 其他</label>
+</fieldset>
+<label>具体需求（必填）<textarea name="details" required maxlength="600" rows="5" placeholder="例如：想学用微信给孩子打视频电话，每周三下午有空。"></textarea></label>
+<p>填写称呼和需求即可。请勿填写身份证号、银行卡号、密码或详细住址。</p>
+<button type="submit">下载登记单</button>
+</form>
+</div>
+</section>
+</main>
+</body>
+</html>

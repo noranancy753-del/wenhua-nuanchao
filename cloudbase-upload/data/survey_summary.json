@@ -1,0 +1,1041 @@
+{
+  "survey_count": 1212,
+  "title": "从“精神空巢”到“文化暖巢”：智能媒介对城乡空巢老人情感支持的双重效应与支持路径——基于河南省1212份问卷的实证调查",
+  "source": "12.1_按文本_豫北地区空巢老人短视频使用情况调查问卷_1212_1212.xlsx",
+  "questions": [
+    {
+      "question": "1. 您的年龄是?【单选题】",
+      "n": 1212,
+      "multiple": false,
+      "options": [
+        {
+          "label": "B. 65—69岁",
+          "count": 520,
+          "percent": 42.9
+        },
+        {
+          "label": "A. 60—64岁",
+          "count": 343,
+          "percent": 28.3
+        },
+        {
+          "label": "C. 70—74岁",
+          "count": 194,
+          "percent": 16.01
+        },
+        {
+          "label": "D. 75—79岁",
+          "count": 123,
+          "percent": 10.15
+        },
+        {
+          "label": "E. 80岁及以上",
+          "count": 32,
+          "percent": 2.64
+        }
+      ]
+    },
+    {
+      "question": "2. 您所在的地区是?【单选题】",
+      "n": 1212,
+      "multiple": false,
+      "options": [
+        {
+          "label": "B. 新乡市",
+          "count": 383,
+          "percent": 31.6
+        },
+        {
+          "label": "A. 安阳市",
+          "count": 331,
+          "percent": 27.31
+        },
+        {
+          "label": "C. 焦作市",
+          "count": 205,
+          "percent": 16.91
+        },
+        {
+          "label": "E. 鹤壁市",
+          "count": 114,
+          "percent": 9.41
+        },
+        {
+          "label": "D. 濮阳市",
+          "count": 108,
+          "percent": 8.91
+        },
+        {
+          "label": "F. 济源示范区",
+          "count": 63,
+          "percent": 5.2
+        },
+        {
+          "label": "G. 其他地区",
+          "count": 8,
+          "percent": 0.66
+        }
+      ]
+    },
+    {
+      "question": "3. 您目前的居住情况是?【单选题】",
+      "n": 1212,
+      "multiple": false,
+      "options": [
+        {
+          "label": "B. 与老伴一起居住",
+          "count": 636,
+          "percent": 52.48
+        },
+        {
+          "label": "C. 与孙辈一起居住",
+          "count": 306,
+          "percent": 25.25
+        },
+        {
+          "label": "A. 独自居住",
+          "count": 158,
+          "percent": 13.04
+        },
+        {
+          "label": "E. 其他",
+          "count": 75,
+          "percent": 6.19
+        },
+        {
+          "label": "D. 与其他亲属一起居住",
+          "count": 37,
+          "percent": 3.05
+        }
+      ]
+    },
+    {
+      "question": "4. 您的子女目前回家看望您的频率是?【单选题】",
+      "n": 1212,
+      "multiple": false,
+      "options": [
+        {
+          "label": "D. 半年左右一次",
+          "count": 462,
+          "percent": 38.12
+        },
+        {
+          "label": "E. 一年及以上才回来一次",
+          "count": 364,
+          "percent": 30.03
+        },
+        {
+          "label": "C. 每季度一至两次",
+          "count": 166,
+          "percent": 13.7
+        },
+        {
+          "label": "B. 每月至少一次",
+          "count": 155,
+          "percent": 12.79
+        },
+        {
+          "label": "A. 每周至少一次",
+          "count": 65,
+          "percent": 5.36
+        }
+      ]
+    },
+    {
+      "question": "5. 您目前是否从事劳动或其他日常活动?【单选题】",
+      "n": 1212,
+      "multiple": false,
+      "options": [
+        {
+          "label": "B. 偶尔从事一些劳动活动",
+          "count": 387,
+          "percent": 31.93
+        },
+        {
+          "label": "C. 主要在家休息，很少参加劳动活动",
+          "count": 376,
+          "percent": 31.02
+        },
+        {
+          "label": "D. 基本不再从事劳动活动",
+          "count": 301,
+          "percent": 24.83
+        },
+        {
+          "label": "A. 经常从事劳动活动（如务农、养殖、零工等）",
+          "count": 148,
+          "percent": 12.21
+        }
+      ]
+    },
+    {
+      "question": "6. 您目前的身体健康状况如何?【单选题】",
+      "n": 1212,
+      "multiple": false,
+      "options": [
+        {
+          "label": "B. 一般，有慢性病，但不影响日常生活",
+          "count": 640,
+          "percent": 52.81
+        },
+        {
+          "label": "C. 较差，身体疾病较多，日常生活受到一定影响",
+          "count": 344,
+          "percent": 28.38
+        },
+        {
+          "label": "A. 很好，基本没有影响生活的疾病",
+          "count": 219,
+          "percent": 18.07
+        },
+        {
+          "label": "D. 很差，行动不便，日常生活需要他人照料",
+          "count": 9,
+          "percent": 0.74
+        }
+      ]
+    },
+    {
+      "question": "7. 您平时使用短视频的频率是?【单选题】",
+      "n": 1212,
+      "multiple": false,
+      "options": [
+        {
+          "label": "A. 每天都看",
+          "count": 551,
+          "percent": 45.46
+        },
+        {
+          "label": "B. 每周看4—6天",
+          "count": 307,
+          "percent": 25.33
+        },
+        {
+          "label": "D. 很少看，每周不足1天",
+          "count": 215,
+          "percent": 17.74
+        },
+        {
+          "label": "C. 每周看1—3天",
+          "count": 82,
+          "percent": 6.77
+        },
+        {
+          "label": "E. 从来不看",
+          "count": 57,
+          "percent": 4.7
+        }
+      ]
+    },
+    {
+      "question": "8. 您平均每天观看短视频的时间大约是?【单选题】",
+      "n": 1209,
+      "multiple": false,
+      "options": [
+        {
+          "label": "C. 1—2小时",
+          "count": 445,
+          "percent": 36.81
+        },
+        {
+          "label": "B. 30分钟—1小时",
+          "count": 322,
+          "percent": 26.63
+        },
+        {
+          "label": "E. 3小时以上",
+          "count": 237,
+          "percent": 19.6
+        },
+        {
+          "label": "D. 2—3小时",
+          "count": 120,
+          "percent": 9.93
+        },
+        {
+          "label": "A. 少于30分钟",
+          "count": 85,
+          "percent": 7.03
+        }
+      ]
+    },
+    {
+      "question": "9. 您主要通过哪些平台观看短视频?",
+      "n": 1209,
+      "multiple": true,
+      "options": [
+        {
+          "label": "C. 微信视频号",
+          "count": 962,
+          "percent": 79.57
+        },
+        {
+          "label": "A. 抖音",
+          "count": 822,
+          "percent": 67.99
+        },
+        {
+          "label": "B. 快手",
+          "count": 293,
+          "percent": 24.23
+        },
+        {
+          "label": "D. 小红书",
+          "count": 65,
+          "percent": 5.38
+        },
+        {
+          "label": "F. 其他",
+          "count": 41,
+          "percent": 3.39
+        },
+        {
+          "label": "E. 哔哩哔哩",
+          "count": 15,
+          "percent": 1.24
+        }
+      ]
+    },
+    {
+      "question": "10. 您平时比较喜欢观看哪些类型的短视频?",
+      "n": 1211,
+      "multiple": true,
+      "options": [
+        {
+          "label": "D. 戏曲、音乐、舞蹈",
+          "count": 1068,
+          "percent": 88.19
+        },
+        {
+          "label": "B. 健康养生、医疗知识",
+          "count": 682,
+          "percent": 56.32
+        },
+        {
+          "label": "E. 搞笑娱乐、生活趣事",
+          "count": 600,
+          "percent": 49.55
+        },
+        {
+          "label": "A. 新闻资讯、社会热点",
+          "count": 539,
+          "percent": 44.51
+        },
+        {
+          "label": "C. 生活技巧、家常做菜",
+          "count": 428,
+          "percent": 35.34
+        },
+        {
+          "label": "G. 亲情、家庭生活",
+          "count": 415,
+          "percent": 34.27
+        },
+        {
+          "label": "F. 农业生产、种植养殖",
+          "count": 350,
+          "percent": 28.9
+        },
+        {
+          "label": "H. 其他",
+          "count": 39,
+          "percent": 3.22
+        }
+      ]
+    },
+    {
+      "question": "11. 您观看短视频的主要原因是什么?",
+      "n": 1211,
+      "multiple": true,
+      "options": [
+        {
+          "label": "A. 打发空闲时间",
+          "count": 1073,
+          "percent": 88.6
+        },
+        {
+          "label": "D. 娱乐放松、缓解心情",
+          "count": 841,
+          "percent": 69.45
+        },
+        {
+          "label": "B. 获取新闻和生活信息",
+          "count": 659,
+          "percent": 54.42
+        },
+        {
+          "label": "C. 学习健康养生或生活知识",
+          "count": 556,
+          "percent": 45.91
+        },
+        {
+          "label": "E. 感觉有人陪伴，减少孤独感",
+          "count": 499,
+          "percent": 41.21
+        },
+        {
+          "label": "F. 与子女、亲友交流分享",
+          "count": 297,
+          "percent": 24.53
+        },
+        {
+          "label": "G. 了解社会和外面的世界",
+          "count": 249,
+          "percent": 20.56
+        },
+        {
+          "label": "H. 其他",
+          "count": 39,
+          "percent": 3.22
+        }
+      ]
+    },
+    {
+      "question": "12. 您通常在什么时间观看短视频?",
+      "n": 1209,
+      "multiple": true,
+      "options": [
+        {
+          "label": "G. 不固定，有空就看",
+          "count": 658,
+          "percent": 54.43
+        },
+        {
+          "label": "F. 睡觉前",
+          "count": 397,
+          "percent": 32.84
+        },
+        {
+          "label": "C. 午饭后或午休时间",
+          "count": 384,
+          "percent": 31.76
+        },
+        {
+          "label": "D. 下午空闲时间",
+          "count": 375,
+          "percent": 31.02
+        },
+        {
+          "label": "E. 晚饭后",
+          "count": 249,
+          "percent": 20.6
+        },
+        {
+          "label": "B. 上午空闲时间",
+          "count": 161,
+          "percent": 13.32
+        },
+        {
+          "label": "A. 早晨起床后",
+          "count": 12,
+          "percent": 0.99
+        }
+      ]
+    },
+    {
+      "question": "14. 平时哪些情况容易让您感到孤单?",
+      "n": 1212,
+      "multiple": true,
+      "options": [
+        {
+          "label": "A. 子女长期不在身边",
+          "count": 1078,
+          "percent": 88.94
+        },
+        {
+          "label": "E. 平时缺少兴趣爱好或娱乐活动",
+          "count": 920,
+          "percent": 75.91
+        },
+        {
+          "label": "B. 身边缺少可以谈心、聊天的亲友",
+          "count": 819,
+          "percent": 67.57
+        },
+        {
+          "label": "C. 腿脚不便，外出和参加活动不方便",
+          "count": 688,
+          "percent": 56.77
+        },
+        {
+          "label": "D. 周围同龄朋友减少",
+          "count": 607,
+          "percent": 50.08
+        },
+        {
+          "label": "G. 家人平时较少关心自己的生活",
+          "count": 523,
+          "percent": 43.15
+        },
+        {
+          "label": "F. 身体不舒服或患有慢性疾病",
+          "count": 498,
+          "percent": 41.09
+        },
+        {
+          "label": "H. 其他",
+          "count": 4,
+          "percent": 0.33
+        }
+      ]
+    },
+    {
+      "question": "16. 您平时与子女联系的频率是?【单选题】",
+      "n": 1212,
+      "multiple": false,
+      "options": [
+        {
+          "label": "D. 每月联系几次",
+          "count": 448,
+          "percent": 36.96
+        },
+        {
+          "label": "E. 很少联系",
+          "count": 322,
+          "percent": 26.57
+        },
+        {
+          "label": "C. 每周联系一次左右",
+          "count": 229,
+          "percent": 18.89
+        },
+        {
+          "label": "B. 每周联系几次",
+          "count": 202,
+          "percent": 16.67
+        },
+        {
+          "label": "A. 每天联系",
+          "count": 11,
+          "percent": 0.91
+        }
+      ]
+    },
+    {
+      "question": "17. 您与子女交流时，通常会聊哪些内容?",
+      "n": 1212,
+      "multiple": true,
+      "options": [
+        {
+          "label": "A. 日常生活和身体健康",
+          "count": 1023,
+          "percent": 84.41
+        },
+        {
+          "label": "B. 家庭琐事和生活安排",
+          "count": 702,
+          "percent": 57.92
+        },
+        {
+          "label": "D. 子女的工作、生活和家庭情况",
+          "count": 635,
+          "percent": 52.39
+        },
+        {
+          "label": "F. 主要是简单问候，很少深入交流",
+          "count": 594,
+          "percent": 49.01
+        },
+        {
+          "label": "C. 自己的烦恼和情绪感受",
+          "count": 392,
+          "percent": 32.34
+        },
+        {
+          "label": "E. 短视频内容、新闻或网络上的事情",
+          "count": 182,
+          "percent": 15.02
+        },
+        {
+          "label": "G. 其他",
+          "count": 37,
+          "percent": 3.05
+        }
+      ]
+    },
+    {
+      "question": "18. 您希望在外子女更多了解您的日常生活吗?【单选题】",
+      "n": 1212,
+      "multiple": false,
+      "options": [
+        {
+          "label": "B. 比较希望",
+          "count": 560,
+          "percent": 46.2
+        },
+        {
+          "label": "A. 非常希望",
+          "count": 480,
+          "percent": 39.6
+        },
+        {
+          "label": "C. 无所谓",
+          "count": 167,
+          "percent": 13.78
+        },
+        {
+          "label": "D. 不太希望",
+          "count": 3,
+          "percent": 0.25
+        },
+        {
+          "label": "E. 完全不希望",
+          "count": 2,
+          "percent": 0.17
+        }
+      ]
+    },
+    {
+      "question": "19. 您是否愿意通过拍摄短视频、发送照片或视频的方式向子女分享自己的生活?【单选题】",
+      "n": 1212,
+      "multiple": false,
+      "options": [
+        {
+          "label": "A. 非常愿意",
+          "count": 553,
+          "percent": 45.63
+        },
+        {
+          "label": "B. 比较愿意",
+          "count": 382,
+          "percent": 31.52
+        },
+        {
+          "label": "C. 看情况",
+          "count": 268,
+          "percent": 22.11
+        },
+        {
+          "label": "D. 不太愿意",
+          "count": 9,
+          "percent": 0.74
+        }
+      ]
+    },
+    {
+      "question": "20. 您是否因为观看短视频这件事与子女发生过争执或矛盾?【单选题】",
+      "n": 1212,
+      "multiple": false,
+      "options": [
+        {
+          "label": "B. 偶尔有",
+          "count": 755,
+          "percent": 62.29
+        },
+        {
+          "label": "C. 从来没有",
+          "count": 291,
+          "percent": 24.01
+        },
+        {
+          "label": "A. 经常有",
+          "count": 166,
+          "percent": 13.7
+        }
+      ]
+    },
+    {
+      "question": "21. 如果发生过矛盾，主要原因是什么?",
+      "n": 921,
+      "multiple": true,
+      "options": [
+        {
+          "label": "E. 子女担心我受到网络诈骗或虚假信息影响",
+          "count": 671,
+          "percent": 72.86
+        },
+        {
+          "label": "A. 子女觉得我观看短视频时间太长，影响休息或眼睛健康",
+          "count": 664,
+          "percent": 72.1
+        },
+        {
+          "label": "B. 子女担心我沉迷手机，影响正常生活",
+          "count": 555,
+          "percent": 60.26
+        },
+        {
+          "label": "C. 子女认为短视频内容不真实或没有价值",
+          "count": 524,
+          "percent": 56.89
+        },
+        {
+          "label": "D. 我与子女对短视频内容的看法不同",
+          "count": 358,
+          "percent": 38.87
+        },
+        {
+          "label": "F. 其他",
+          "count": 16,
+          "percent": 1.74
+        }
+      ]
+    },
+    {
+      "question": "23. 您是否遇到过以下情况?",
+      "n": 1212,
+      "multiple": true,
+      "options": [
+        {
+          "label": "A. 看到过夸大功效的保健品或医疗宣传",
+          "count": 1070,
+          "percent": 88.28
+        },
+        {
+          "label": "B. 看到过虚假的新闻或社会热点信息",
+          "count": 902,
+          "percent": 74.42
+        },
+        {
+          "label": "C. 看到过疑似AI合成的人物、声音或视频",
+          "count": 739,
+          "percent": 60.97
+        },
+        {
+          "label": "D. 收到过短视频平台上的陌生人私信或可疑链接",
+          "count": 683,
+          "percent": 56.35
+        },
+        {
+          "label": "E. 遇到过投资理财、中奖、领取补贴等可疑信息",
+          "count": 448,
+          "percent": 36.96
+        },
+        {
+          "label": "F. 曾经因网络信息产生过经济损失",
+          "count": 294,
+          "percent": 24.26
+        },
+        {
+          "label": "H. 不太清楚，无法判断",
+          "count": 42,
+          "percent": 3.47
+        },
+        {
+          "label": "G. 从未遇到过上述情况",
+          "count": 28,
+          "percent": 2.31
+        }
+      ]
+    },
+    {
+      "question": "24. 当您看到不确定是否真实的短视频信息时，通常会怎么做?【单选题】",
+      "n": 1212,
+      "multiple": false,
+      "options": [
+        {
+          "label": "B. 先看看其他用户的评论",
+          "count": 424,
+          "percent": 34.98
+        },
+        {
+          "label": "E. 不相信，也不采取任何行动",
+          "count": 296,
+          "percent": 24.42
+        },
+        {
+          "label": "C. 向子女、亲友或其他熟人询问",
+          "count": 191,
+          "percent": 15.76
+        },
+        {
+          "label": "F. 不知道应该如何判断",
+          "count": 181,
+          "percent": 14.93
+        },
+        {
+          "label": "D. 通过新闻、官方网站等其他渠道核实",
+          "count": 79,
+          "percent": 6.52
+        },
+        {
+          "label": "A. 直接相信并按照视频内容行动",
+          "count": 41,
+          "percent": 3.38
+        }
+      ]
+    },
+    {
+      "question": "25. 如果短视频中有人声称可以通过转账、投资或提供个人信息获得收益，您会怎么做?【单选题】",
+      "n": 1212,
+      "multiple": false,
+      "options": [
+        {
+          "label": "B. 先尝试了解情况，再决定是否操作",
+          "count": 542,
+          "percent": 44.72
+        },
+        {
+          "label": "C. 不轻易相信，会向家人或相关部门核实",
+          "count": 269,
+          "percent": 22.19
+        },
+        {
+          "label": "E. 不清楚应该怎么处理",
+          "count": 267,
+          "percent": 22.03
+        },
+        {
+          "label": "D. 直接忽略或举报",
+          "count": 131,
+          "percent": 10.81
+        },
+        {
+          "label": "A. 相信对方并按照要求操作",
+          "count": 3,
+          "percent": 0.25
+        }
+      ]
+    },
+    {
+      "question": "26. 您更希望社区为老年人提供哪些服务?",
+      "n": 1212,
+      "multiple": true,
+      "options": [
+        {
+          "label": "D. 志愿者上门聊天、情感陪伴",
+          "count": 1095,
+          "percent": 90.35
+        },
+        {
+          "label": "E. 组织老年人开展文娱、健身和集体活动",
+          "count": 1092,
+          "percent": 90.1
+        },
+        {
+          "label": "B. 智能手机和短视频使用技能教学",
+          "count": 1075,
+          "percent": 88.7
+        },
+        {
+          "label": "A. 防范网络诈骗、识别虚假信息的知识培训",
+          "count": 1035,
+          "percent": 85.4
+        },
+        {
+          "label": "F. 提供健康咨询和医疗知识宣传",
+          "count": 725,
+          "percent": 59.82
+        },
+        {
+          "label": "C. AI合成视频、虚假信息识别指导",
+          "count": 708,
+          "percent": 58.42
+        },
+        {
+          "label": "G. 帮助老年人与子女加强沟通",
+          "count": 670,
+          "percent": 55.28
+        },
+        {
+          "label": "H. 其他",
+          "count": 4,
+          "percent": 0.33
+        }
+      ]
+    },
+    {
+      "question": "27. 如果社区定期开展老年人手机技能或网络安全培训，您愿意参加吗?【单选题】",
+      "n": 1212,
+      "multiple": false,
+      "options": [
+        {
+          "label": "A. 非常愿意",
+          "count": 477,
+          "percent": 39.36
+        },
+        {
+          "label": "B. 比较愿意",
+          "count": 475,
+          "percent": 39.19
+        },
+        {
+          "label": "C. 看具体安排",
+          "count": 249,
+          "percent": 20.54
+        },
+        {
+          "label": "D. 不太愿意",
+          "count": 11,
+          "percent": 0.91
+        }
+      ]
+    },
+    {
+      "question": "28. 如果社区组织志愿者上门陪您聊天、听您讲述生活，您愿意接受吗?【单选题】",
+      "n": 1212,
+      "multiple": false,
+      "options": [
+        {
+          "label": "A. 非常愿意",
+          "count": 475,
+          "percent": 39.19
+        },
+        {
+          "label": "B. 比较愿意",
+          "count": 438,
+          "percent": 36.14
+        },
+        {
+          "label": "C. 可以尝试",
+          "count": 290,
+          "percent": 23.93
+        },
+        {
+          "label": "D. 不太愿意",
+          "count": 8,
+          "percent": 0.66
+        },
+        {
+          "label": "E. 完全不愿意",
+          "count": 1,
+          "percent": 0.08
+        }
+      ]
+    },
+    {
+      "question": "29. 您更喜欢通过哪种方式接受社区服务?",
+      "n": 1212,
+      "multiple": true,
+      "options": [
+        {
+          "label": "B. 志愿者上门提供帮助",
+          "count": 1149,
+          "percent": 94.8
+        },
+        {
+          "label": "D. 在社区活动中心参加活动",
+          "count": 1038,
+          "percent": 85.64
+        },
+        {
+          "label": "A. 社区集中开展讲座或培训",
+          "count": 853,
+          "percent": 70.38
+        },
+        {
+          "label": "E. 由家人协助学习和使用",
+          "count": 740,
+          "percent": 61.06
+        },
+        {
+          "label": "C. 通过微信群、短视频等线上方式学习",
+          "count": 674,
+          "percent": 55.61
+        },
+        {
+          "label": "F. 其他",
+          "count": 9,
+          "percent": 0.74
+        }
+      ]
+    }
+  ],
+  "scales": [
+    {
+      "name": "现实孤独感",
+      "mean": 3.928,
+      "sd": 0.513,
+      "alpha": 0.817,
+      "items": [
+        {
+          "label": "13. 现实孤独感量表评分标准：1＝完全不符合；2＝不太符合；3＝一般；4＝比较符合；5＝完全符合。请对以下每句话分别选择一个答案。—（1）日常生活中，我经常感到孤单",
+          "mean": 3.799
+        },
+        {
+          "label": "（2）当我遇到烦心事时，常常找不到可以倾诉的人",
+          "mean": 3.891
+        },
+        {
+          "label": "（3）我觉得身边缺少能够理解和关心我的人",
+          "mean": 4.014
+        },
+        {
+          "label": "（4）子女不在身边时，我会感到缺少情感上的陪伴",
+          "mean": 4.098
+        },
+        {
+          "label": "（5）我觉得自己的日常生活中缺少与他人交流的机会",
+          "mean": 3.987
+        },
+        {
+          "label": "（6）即使身边有人，我有时仍然会感到孤独",
+          "mean": 3.778
+        }
+      ]
+    },
+    {
+      "name": "情感陪伴体验",
+      "mean": 3.799,
+      "sd": 0.754,
+      "alpha": 0.89,
+      "items": [
+        {
+          "label": "15. 短视频情感陪伴体验量表评分标准：1＝完全不符合；2＝不太符合；3＝一般；4＝比较符合；5＝完全符合。—（1）观看短视频时，我会感到有人陪伴，不再那么孤单",
+          "mean": 3.622
+        },
+        {
+          "label": "（2）短视频内容能够给我带来情绪上的安慰和温暖",
+          "mean": 3.808
+        },
+        {
+          "label": "（3）观看自己喜欢的短视频博主时，我会产生亲切感",
+          "mean": 3.884
+        },
+        {
+          "label": "（4）当我独处或感到无聊时，观看短视频能够让我获得陪伴感",
+          "mean": 3.837
+        },
+        {
+          "label": "（5）心情不好时，观看短视频能够让我感到轻松一些",
+          "mean": 3.842
+        }
+      ]
+    },
+    {
+      "name": "风险识别与应对",
+      "mean": 3.259,
+      "sd": 0.789,
+      "alpha": 0.845,
+      "items": [
+        {
+          "label": "22. 短视频信息风险识别与应对量表评分标准：1＝完全不符合；2＝不太符合；3＝一般；4＝比较符合；5＝完全符合。—（1）我能够注意到短视频中可能存在不真实的信息",
+          "mean": 3.226
+        },
+        {
+          "label": "（2）看到涉及健康、医疗或养生的内容时，我会谨慎判断",
+          "mean": 3.291
+        },
+        {
+          "label": "（3）遇到看起来不太真实的视频时，我会怀疑其真实性",
+          "mean": 3.182
+        },
+        {
+          "label": "（4）遇到涉及转账、投资或领取福利的信息时，我会提高警惕",
+          "mean": 3.466
+        },
+        {
+          "label": "（5）对自己无法判断的信息，我会向家人询问或通过其他渠道核实",
+          "mean": 3.129
+        }
+      ]
+    }
+  ],
+  "correlation": [
+    [
+      1.0,
+      0.0834,
+      -0.1119
+    ],
+    [
+      0.0834,
+      1.0,
+      0.4928
+    ],
+    [
+      -0.1119,
+      0.4928,
+      1.0
+    ]
+  ]
+}
